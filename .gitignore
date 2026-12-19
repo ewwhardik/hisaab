@@ -1,0 +1,17 @@
+node_modules
+dist
+.DS_Store
+*.local
+coverage
+.vercel
+.env
+.env.*
+!.env.example
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+
+# large rendered video artifact
+submission/*.mp4
